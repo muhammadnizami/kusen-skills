@@ -29,7 +29,7 @@ Nobody approves their own work. The tester gets the specification and the result
 > 3. Try to make a wrong result pass: damaged, old, missing or empty input, crashes at odd moments, steps whose failure is ignored.
 > 4. Look for tests that do not test what they say.
 > 5. Undo protections one at a time in a copy. Does a test notice?
-> 6. Read the report and screenshots as someone who has never seen the code.
+> 6. Read the report as someone who has never seen the code. Does each screenshot show something that text could not?
 > 7. Look for personal details, passwords and Microsoft files.
 >
 > **Report:** a table of the checks and one of the requirements, with evidence. Findings, most serious first, with exact steps, marked as reproduced or suspected. What you could not verify. A verdict: pass, pass with small fixes, or fail.
