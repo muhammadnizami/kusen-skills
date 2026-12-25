@@ -1,0 +1,16 @@
+name: Plugin
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  install:
+    name: The plugin installs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm install --global @anthropic-ai/claude-code
+      - run: claude plugin validate . --strict
+      - run: |
+          claude plugin marketplace add ./
+          claude plugin install kusen@kusen
+          claude plugin details kusen

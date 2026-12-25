@@ -1,0 +1,12 @@
+{
+  "name": "kusen",
+  "description": "Skills for building Kusen, an open-source system that runs Windows programs",
+  "owner": { "name": "Kusen contributors" },
+  "plugins": [
+    {
+      "name": "kusen",
+      "source": "./",
+      "description": "Skills for building Kusen, an open-source system that runs Windows programs"
+    }
+  ]
+}

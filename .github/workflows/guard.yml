@@ -1,0 +1,7 @@
+name: Guard
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  guard:
+    uses: muhammadnizami/kusen/.github/workflows/guard.yml@main

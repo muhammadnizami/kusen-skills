@@ -1,0 +1,8 @@
+{
+  "name": "kusen",
+  "version": "0.1.0",
+  "description": "Skills for building Kusen, an open-source system that runs Windows programs",
+  "author": { "name": "Kusen contributors" },
+  "homepage": "https://github.com/muhammadnizami/kusen-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+# Kusen skills
+
+[Claude Code](https://code.claude.com) skills used to build [Kusen](https://github.com/muhammadnizami/kusen). They are packaged as a plugin, so every session works the same way.
+
+| Skill | Use it to |
+|---|---|
+| `write-fsd` | Write or change a chapter of the functional specification |
+
+Install in Claude Code:
+
+```
+/plugin marketplace add muhammadnizami/kusen-skills
+/plugin install kusen@kusen
+```
+
+A skill is added only after the job has been done by hand, so each one describes something that worked. The skills refer to Kusen's own repositories, but the approach should carry over to other projects.
+
+Licensed under [MIT](LICENSE).
