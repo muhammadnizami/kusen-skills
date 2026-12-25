@@ -5,6 +5,8 @@
 | Skill | Use it to |
 |---|---|
 | `write-fsd` | Write or change a chapter of the functional specification |
+| `run-qa` | Have a separate session test an item before it is merged |
+| `publish-evidence` | Turn a test run into a report people can read, and publish it |
 
 Install in Claude Code:
 
